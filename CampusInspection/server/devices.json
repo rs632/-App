@@ -1,0 +1,169 @@
+{
+  "classrooms": [
+    {
+      "id": "A101",
+      "name": "A101 多媒体教室",
+      "building": "教学楼 A",
+      "floor": 1,
+      "devices": [
+        {
+          "code": "PRJ-A101-01",
+          "name": "激光投影仪",
+          "type": "投影设备",
+          "status": "正常",
+          "address": "讲台左侧吊装"
+        },
+        {
+          "code": "AC-A101-01",
+          "name": "立式空调",
+          "type": "空调设备",
+          "status": "正常",
+          "address": "教室后墙东侧"
+        },
+        {
+          "code": "CAM-A101-01",
+          "name": "录播摄像头",
+          "type": "视频设备",
+          "status": "待检修",
+          "address": "讲台正上方"
+        },
+        {
+          "code": "AMP-A101-01",
+          "name": "功放一体机",
+          "type": "音频设备",
+          "status": "正常",
+          "address": "讲台多媒体柜"
+        },
+        {
+          "code": "WB-A101-01",
+          "name": "交互电子白板",
+          "type": "显示设备",
+          "status": "正常",
+          "address": "教室前方中央"
+        },
+        {
+          "code": "LOCK-A101-01",
+          "name": "智能门禁",
+          "type": "安防设备",
+          "status": "故障",
+          "address": "教室前门"
+        }
+      ]
+    },
+    {
+      "id": "A205",
+      "name": "A205 智慧教室",
+      "building": "教学楼 A",
+      "floor": 2,
+      "devices": [
+        {
+          "code": "PRJ-A205-01",
+          "name": "超短焦投影仪",
+          "type": "投影设备",
+          "status": "正常",
+          "address": "白板上方"
+        },
+        {
+          "code": "AC-A205-01",
+          "name": "中央空调控制面板",
+          "type": "空调设备",
+          "status": "待检修",
+          "address": "教室前门内侧"
+        },
+        {
+          "code": "TAB-A205-01",
+          "name": "小组互动大屏",
+          "type": "显示设备",
+          "status": "正常",
+          "address": "教室东侧墙面"
+        },
+        {
+          "code": "AP-A205-01",
+          "name": "无线接入点",
+          "type": "网络设备",
+          "status": "正常",
+          "address": "天花板中央"
+        }
+      ]
+    },
+    {
+      "id": "B203",
+      "name": "B203 实验准备室",
+      "building": "实验楼 B",
+      "floor": 2,
+      "devices": []
+    },
+    {
+      "id": "B305",
+      "name": "B305 网络实验室",
+      "building": "实验楼 B",
+      "floor": 3,
+      "devices": [
+        {
+          "code": "SW-B305-01",
+          "name": "核心交换机",
+          "type": "网络设备",
+          "status": "正常",
+          "address": "机柜 U12"
+        },
+        {
+          "code": "AC-B305-01",
+          "name": "机柜精密空调",
+          "type": "空调设备",
+          "status": "正常",
+          "address": "机柜南侧"
+        },
+        {
+          "code": "CAM-B305-01",
+          "name": "半球监控摄像头",
+          "type": "视频设备",
+          "status": "正常",
+          "address": "实验室东北角"
+        },
+        {
+          "code": "UPS-B305-01",
+          "name": "不间断电源",
+          "type": "供电设备",
+          "status": "待检修",
+          "address": "机柜底部"
+        },
+        {
+          "code": "AP-B305-01",
+          "name": "高密度无线接入点",
+          "type": "网络设备",
+          "status": "正常",
+          "address": "实验室中部天花板"
+        }
+      ]
+    },
+    {
+      "id": "C102",
+      "name": "C102 图书馆研讨室",
+      "building": "图书馆",
+      "floor": 1,
+      "devices": [
+        {
+          "code": "PRJ-C102-01",
+          "name": "便携投影仪",
+          "type": "投影设备",
+          "status": "正常",
+          "address": "会议桌上方"
+        },
+        {
+          "code": "AC-C102-01",
+          "name": "壁挂空调",
+          "type": "空调设备",
+          "status": "正常",
+          "address": "南墙窗户上方"
+        },
+        {
+          "code": "CAM-C102-01",
+          "name": "会议摄像头",
+          "type": "视频设备",
+          "status": "正常",
+          "address": "电视墙中央"
+        }
+      ]
+    }
+  ]
+}
